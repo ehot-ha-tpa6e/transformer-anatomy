@@ -83,6 +83,7 @@ class TransformerDecoder(nn.Module):
         x_ids: torch.Tensor,
         memory: torch.Tensor,
         mask: torch.Tensor | None = None,
+        return_attn: bool = False,
     ) -> torch.Tensor:
         x = self.token_emb(x_ids)
         x = self.pos_enc(x)

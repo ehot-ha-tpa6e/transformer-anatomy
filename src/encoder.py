@@ -44,7 +44,7 @@ class TransformerEncoder(nn.Module):
         # Финальный LayerNorm (нужен для pre-norm варианта)
         self.final_norm = nn.LayerNorm(d_model)
 
-    def forward(self, x_ids: torch.Tensor, mask: torch.Tensor | None = None) -> torch.Tensor:
+    def forward(self, x_ids: torch.Tensor, mask: torch.Tensor | None = None, return_attn: bool = False) -> torch.Tensor:
         """
         Args:
             x_ids: (batch, seq) — индексы токенов
