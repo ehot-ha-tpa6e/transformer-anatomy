@@ -68,6 +68,7 @@
 
 ## Структура
 
+```text
 transformer-anatomy/
 ├── src/
 │   ├── attention.py
