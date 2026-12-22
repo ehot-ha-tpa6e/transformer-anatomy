@@ -101,23 +101,3 @@ transformer-anatomy/
 │   │   └── 03_train_long.ipynb
 │   └── tests/
 └── models/
-
-## Быстрый запуск
-
-git clone https://github.com/ehot-ha-tpa6e/RAG-agent.git
-cd RAG-agent
-python -m venv venv
-# Windows: .\venv\Scripts\Activate.ps1
-# Linux/macOS: source venv/bin/activate
-
-pip install torch --index-url https://download.pytorch.org/whl/cpu
-pip install -r requirements.txt
-
-# Положить data/raw/povarenok.csv
-python notebooks/02_prepare.py
-python notebooks/04_build_index.py
-
-# CLI
-python chat.py --demo --dtype bf16
-# Streamlit
-streamlit run app.py
