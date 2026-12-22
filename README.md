@@ -102,7 +102,8 @@ transformer-anatomy/
 │   │   └── 03_train_long.ipynb
 │   └── tests/
 └── models/
-Быстрый запуск
+
+## Быстрый запуск
 
 git clone https://github.com/ehot-ha-tpa6e/transformer-anatomy.git
 cd transformer-anatomy
