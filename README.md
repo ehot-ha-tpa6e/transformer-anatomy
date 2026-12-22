@@ -68,7 +68,6 @@
 
 ## Структура
 
-```text
 transformer-anatomy/
 ├── src/
 │   ├── attention.py
@@ -105,29 +104,20 @@ transformer-anatomy/
 
 ## Быстрый запуск
 
-git clone https://github.com/ehot-ha-tpa6e/transformer-anatomy.git
-cd transformer-anatomy
-
+git clone https://github.com/ehot-ha-tpa6e/RAG-agent.git
+cd RAG-agent
 python -m venv venv
-# Windows:
-.\venv\Scripts\Activate.ps1
-# Linux/macOS:
-source venv/bin/activate
+# Windows: .\venv\Scripts\Activate.ps1
+# Linux/macOS: source venv/bin/activate
 
 pip install torch --index-url https://download.pytorch.org/whl/cpu
 pip install -r requirements.txt
 
-# Юнит-тесты модулей
-python tests/test_attention.py
-python tests/test_encoder.py
+# Положить data/raw/povarenok.csv
+python notebooks/02_prepare.py
+python notebooks/04_build_index.py
 
-# HW2 (TinyGSM) — рекомендуется на GPU (Colab T4)
-python hw2_code_gen/tests/test_dataset.py
-Источники
-Vaswani et al., «Attention Is All You Need», 2017
-
-Devlin et al., BERT, 2019
-
-Lan et al., ALBERT, 2019
-
-TinyGSM: https://huggingface.co/datasets/SlavaYus/tinysms_qa_12m
+# CLI
+python chat.py --demo --dtype bf16
+# Streamlit
+streamlit run app.py

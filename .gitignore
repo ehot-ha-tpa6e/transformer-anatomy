@@ -9,3 +9,8 @@ data/*.pkl
 *.egg-info/
 .vscode/
 .idea/
+# HW2 data
+hw2_code_gen/data/
+hw2_code_gen/models/
+hw2_code_gen/*.parquet
+*.parquet
